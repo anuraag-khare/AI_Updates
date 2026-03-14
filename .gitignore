@@ -9,6 +9,11 @@ wheels/
 # Virtual environments
 .venv
 
+# Scrapling adaptive selector cache
+.scrapling.sqlite
+.scrapling.sqlite-shm
+.scrapling.sqlite-wal
+
 # Environment Variables
 .env
 
